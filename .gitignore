@@ -1,0 +1,11 @@
+node_modules/
+.output
+makefun-run.json
+transcripts.tar.gz
+kit/
+output/
+keypair.json
+.main.ts.baseline
+!.makefun/
+!.makefun/owner.json
+!.makefun/freshness.json
